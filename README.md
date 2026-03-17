@@ -4,32 +4,32 @@
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.4-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Bu proje, kullanıcıların hisse senedi portföylerini yönetebilecekleri, kâr/zarar analizleri yapabilecekleri ve ilişkisel veritabanı mimarisiyle güçlendirilmiş bir **Spring Boot REST API** uygulamasıdır.
+A high-performance **Spring Boot REST API** designed for portfolio management and financial analysis. This project features a robust relational database architecture, comprehensive unit testing, and professional error handling.
 
-## 🚀 Öne Çıkan Özellikler
-- **Gelişmiş Veri Modeli:** Kullanıcılar ve hisseler arasında `@ManyToOne` ilişkisi ile gerçekçi veri yönetimi.
-- **Finansal Analiz Motoru:** Portföy maliyeti, anlık piyasa değeri ve dinamik kâr/zarar hesaplamaları.
-- **Global Hata Yönetimi:** Tüm `RuntimeException` ve `Validation` hataları için standartlaştırılmış JSON yanıtları.
-- **Modern Mimari:** MapStruct ile DTO dönüşümleri ve Lombok ile temiz kod (Boilerplate-free).
-- **Veri Doğrulama:** Hibernate Validator ile giriş seviyesinde veri güvenliği.
+## 🚀 Key Features
+- **Relational Data Modeling:** Implements `@ManyToOne` relationships between Users and Assets for realistic data management.
+- **Financial Analysis Engine:** Real-time calculation of total portfolio cost, current market value, and dynamic profit/loss percentages.
+- **Global Exception Handling:** Centralized error management providing standardized JSON responses for `RuntimeException` and `Validation` errors.
+- **Modern Clean Architecture:** Utilizes **MapStruct** for DTO mapping and **Lombok** for boilerplate-free, maintainable code.
+- **Data Validation:** Strict input control using Hibernate Validator constraints.
 
-## 🛠️ Teknoloji Yığını
+## 🛠️ Technology Stack
 - **Backend:** Java 21, Spring Boot 3.3.4
 - **Persistence:** Spring Data JPA, H2 Database (In-Memory)
 - **Mapping & Tooling:** MapStruct, Lombok
 - **Documentation:** Swagger UI / OpenAPI 3.0
 - **Testing:** JUnit 5, Mockito
 
-## 🧪 Test Disiplini
-Proje, **Mockito** kullanılarak veritabanından izole edilmiş birim testleri (Unit Tests) ile korunmaktadır. 
-- ✅ Başarılı kayıt ve veri tutarlılığı testleri.
-- ✅ `EntityNotFound` gibi negatif senaryoların ve hata mesajlarının doğrulanması.
+## 🧪 Testing Strategy
+The project maintains high reliability through a comprehensive test suite using **JUnit 5** and **Mockito**:
+- ✅ **Positive Scenarios:** Validating successful data persistence and relational integrity.
+- ✅ **Negative Scenarios:** Verifying error handling (e.g., `EntityNotFound`) and custom error messages.
 
-## 🏁 Kurulum ve Çalıştırma
-1. Projeyi klonlayın: `git clone https://github.com/em1rhankose/InvestiTrack-Spring-API.git`
-2. Bağımlılıkları yükleyin: `mvn clean install`
-3. Uygulamayı çalıştırın: `mvn spring-boot:run`
-4. API Dökümantasyonuna erişin: `http://localhost:8080/swagger-ui/index.html`
+## 🏁 Getting Started
+1. Clone the repository: `git clone https://github.com/em1rhankose/InvestiTrack-Spring-API.git`
+2. Install dependencies: `mvn clean install`
+3. Run the application: `mvn spring-boot:run`
+4. Access API Documentation: `http://localhost:8080/swagger-ui/index.html`
 
 ---
-*Bu proje bir eğitim çalışması olup, finansal tavsiye niteliği taşımamaktadır.*
+*Disclaimer: This project is for educational purposes and does not constitute financial advice.*
